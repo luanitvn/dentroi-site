@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đèn Trôi: Thả Đèn Hoa Đăng</title>
+<meta name="title-vi" content="Đèn Trôi: Thả Đèn Hoa Đăng">
+<meta name="title-en" content="Đèn Trôi: Lantern River">
+<meta name="description" content="Dẫn một ngọn đèn hoa đăng xuôi sông, thắp sáng làng quê, nhận lại một lá thư. Guide a lotus lantern down a lacquer river, light the villages, get a letter.">
+<meta name="theme-color" content="#120907">
+<meta property="og:title" content="Đèn Trôi: Thả Đèn Hoa Đăng">
+<meta property="og:description" content="Một ngọn đèn hoa đăng. Một lời nguyện. Một dòng sông vẽ bằng sơn mài.">
+<meta property="og:image" content="assets/icon-512.png">
+<link rel="icon" href="assets/icon-128.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main"><span lang="vi">Bỏ qua tới nội dung</span><span lang="en">Skip to content</span></a>
+<header class="top">
+<a class="brand" href="index.html"><img src="assets/icon-128.png" width="32" height="32" alt=""><span>Đèn Trôi</span></a>
+<nav aria-label="Trang / Pages"><a href="privacy.html"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a><a href="terms.html"><span lang="vi">Điều khoản</span><span lang="en">Terms</span></a><a href="support.html"><span lang="vi">Hỗ trợ</span><span lang="en">Support</span></a></nav>
+<div class="lang" role="group" aria-label="Ngôn ngữ / Language"><button type="button" data-l="vi">VI</button><button type="button" data-l="en">EN</button></div>
+</header>
+
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<div>
+<div class="eyebrow"><span lang="vi">Tranh sơn mài</span><span lang="en">A lacquer painting</span></div>
+<h1 class="h1-glow">Đèn Trôi</h1>
+<p class="sub"><span lang="vi">Một ngọn đèn hoa đăng. Một lời nguyện. Một dòng sông vẽ bằng sơn mài.</span><span lang="en">One lotus lantern. One wish. One river painted in Vietnamese lacquer.</span></p>
+<p class="tag"><span lang="vi">Viết một điều muốn gửi theo dòng nước, rồi dẫn ngọn đèn xuôi sông qua những làng quê Việt Nam trong đêm.</span><span lang="en">Write something you want to send down the river, then guide your lantern through Vietnamese villages at night.</span></p>
+<div class="stores">
+<a class="store" data-store="appstore" aria-disabled="true"><small><span lang="vi">Tải trên</span><span lang="en">Download on the</span></small><b>App Store</b></a>
+<a class="store" data-store="play" aria-disabled="true"><small><span lang="vi">Tải trên</span><span lang="en">Get it on</span></small><b>Google Play</b></a>
+</div>
+<p class="soon"><span lang="vi">Sắp ra mắt trên iPhone, iPad và Android. Tiếng Việt và tiếng Anh.</span><span lang="en">Coming soon to iPhone, iPad and Android. In Vietnamese and English.</span></p>
+</div>
+<div class="stage" id="stage">
+<img class="river" src="assets/river.svg" alt="">
+<canvas class="fx fx-back" aria-hidden="true"></canvas>
+<button type="button" class="wick" aria-label="Châm lửa / Light the lantern">
+<img class="lamp unlit" src="assets/lanterns/sen-unlit.svg" alt="">
+<img class="lamp lit" src="assets/lanterns/sen-lit.svg" alt="">
+</button>
+<canvas class="fx fx-front" aria-hidden="true"></canvas>
+<p class="taphint"><span lang="vi">Chạm vào bấc đèn để châm lửa</span><span lang="en">Touch the wick to light the lantern</span></p>
+</div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="h-play">
+<div class="wrap">
+<div class="eyebrow"><span lang="vi">Cách chơi</span><span lang="en">How it plays</span></div>
+<h2 id="h-play"><span lang="vi">Thắp đèn cho người, đường mình cũng sáng</span><span lang="en">Light a lamp for others, and your own path grows brighter</span></h2>
+<p class="lead"><span lang="vi">Cả trò chơi là một bức tranh sơn mài sống: vàng lá, son đỏ, vỏ trứng, trăng in trên mặt nước.</span><span lang="en">The whole game is a living lacquer painting: gold leaf, cinnabar red, inlaid eggshell, and a moon resting on the water.</span></p>
+<div class="feats">
+<div class="feat"><h3><span lang="vi">Năm làng ven sông</span><span lang="en">Five villages</span></h3><p><span lang="vi">Mỗi làng có một người đang mang một nỗi niềm: bà cụ chờ đò, hai anh em giận nhau, cậu học trò sợ thi. Lướt đèn sát bờ để thắp sáng cho họ.</span><span lang="en">Each has someone carrying something: a grandmother waiting for the last ferry, two brothers who stopped speaking, a student afraid of the exam. Drift close to the bank to light their lamps.</span></p></div>
+<div class="feat"><h3><span lang="vi">Một lá thư từ dòng sông</span><span lang="en">A letter from the river</span></h3><p><span lang="vi">Khi đèn tới bến, dòng sông ghép những cánh hoa bạn nhận được thành một lá thư gửi riêng cho bạn, kèm một việc nhỏ có thể làm ngay đêm nay.</span><span lang="en">When your lantern reaches the end, the river weaves the petals you gathered into a letter written for you, with one small thing you can do tonight.</span></p></div>
+<div class="feat"><h3><span lang="vi">Một ngón tay là đủ</span><span lang="en">One finger is enough</span></h3><p><span lang="vi">Vuốt để tạo gió, giữ ngón tay để đèn sáng hơn, vẽ nét cọ để làm lặng sóng. Ngọn nến chỉ cháy chừng hai phút.</span><span lang="en">Swipe to make wind, hold to make your lantern glow brighter, paint a brushstroke to calm the water. The candle burns for about two minutes.</span></p></div>
+</div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="h-shots" style="padding-top:0">
+<div class="wrap">
+<h2 id="h-shots" class="eyebrow" style="font-size:15px;color:var(--shell-dim);font-style:italic"><span lang="vi">Trong trò chơi</span><span lang="en">In the game</span></h2>
+<div class="shots" tabindex="0" aria-label="Ảnh màn hình / Screenshots">
+<figure><img src="assets/shots/main.webp" alt="" loading="lazy" width="585" height="1266"><figcaption><span lang="vi">Thả một ngọn đèn, gửi theo một lời nguyện</span><span lang="en">Float a lantern, send a wish</span></figcaption></figure>
+<figure><img src="assets/shots/mapfirst.webp" alt="" loading="lazy" width="585" height="1266"><figcaption><span lang="vi">Tám dòng sông cho tám điều bạn mang</span><span lang="en">Eight rivers for eight things you carry</span></figcaption></figure>
+<figure><img src="assets/shots/play.webp" alt="" loading="lazy" width="585" height="1266"><figcaption><span lang="vi">Lửa Đêm bay theo đèn. Bạn không đi một mình.</span><span lang="en">Night Fire follows your lantern. You are not alone.</span></figcaption></figure>
+<figure><img src="assets/shots/thanks.webp" alt="" loading="lazy" width="585" height="1266"><figcaption><span lang="vi">Thắp đèn cho người, đường mình cũng sáng</span><span lang="en">Light a lamp for others, and your path grows brighter</span></figcaption></figure>
+<figure><img src="assets/shots/letter.webp" alt="" loading="lazy" width="585" height="1266"><figcaption><span lang="vi">Dòng sông gửi lại cho bạn một lá thư</span><span lang="en">The river writes you a letter</span></figcaption></figure>
+<figure><img src="assets/shots/marketlanterns.webp" alt="" loading="lazy" width="585" height="1266"><figcaption><span lang="vi">Chợ Đêm: đổi đèn và nhạc bằng Lửa Đêm</span><span lang="en">The Night Market: lanterns and music for Night Fire</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="h-rivers" style="background:linear-gradient(transparent,rgba(42,18,9,.45),transparent)">
+<div class="wrap">
+<div class="eyebrow"><span lang="vi">Tám dòng sông</span><span lang="en">Eight rivers</span></div>
+<h2 id="h-rivers"><span lang="vi">Tám điều bạn muốn gửi đi, tám cách trôi</span><span lang="en">Eight things you carry, eight ways to drift</span></h2>
+<div class="rivers">
+<figure class="river"><img src="assets/rivers/venha.svg" alt="" loading="lazy"><figcaption><b><span lang="vi">Về Nhà</span><span lang="en">Homeward</span></b><span lang="vi">Đá ngầm và đoạn tối, những lời nói nặng giữa người thân.</span><span lang="en">Hidden rocks and a dark stretch, like hard words between family.</span></figcaption></figure>
+<figure class="river"><img src="assets/rivers/doibo.svg" alt="" loading="lazy"><figcaption><b><span lang="vi">Đôi Bờ</span><span lang="en">Two Shores</span></b><span lang="vi">Một ngọn đèn khác trôi cạnh bạn, nối bằng sợi tơ hồng.</span><span lang="en">A second lantern drifts beside you, tied by a red thread.</span></figcaption></figure>
+<figure class="river"><img src="assets/rivers/suoilanh.svg" alt="" loading="lazy"><figcaption><b><span lang="vi">Suối Lành</span><span lang="en">Gentle Stream</span></b><span lang="vi">Biết dừng nghỉ bên bến sen.</span><span lang="en">Learn to rest by the lotus landings.</span></figcaption></figure>
+<figure class="river"><img src="assets/rivers/thacghenh.svg" alt="" loading="lazy"><figcaption><b><span lang="vi">Thác Ghềnh</span><span lang="en">Rapids</span></b><span lang="vi">Ghềnh nối ghềnh, chọn chỗ dừng giữa dòng xiết.</span><span lang="en">Rapid after rapid, choose where to stop in the rush.</span></figcaption></figure>
+<figure class="river"><img src="assets/rivers/densach.svg" alt="" loading="lazy"><figcaption><b><span lang="vi">Đèn Sách</span><span lang="en">Lamp and Book</span></b><span lang="vi">Lửa Đêm bay thành dòng như chữ trên trang sách.</span><span lang="en">Night Fire flies in lines, like words on a page.</span></figcaption></figure>
+<figure class="river"><img src="assets/rivers/nhothuong.svg" alt="" loading="lazy"><figcaption><b><span lang="vi">Nhớ Thương</span><span lang="en">Remembrance</span></b><span lang="vi">Không đếm giờ, không thua, tên người bạn nhớ hiện trên mặt nước.</span><span lang="en">No timer, no losing, the name you miss written on the water.</span></figcaption></figure>
+<figure class="river"><img src="assets/rivers/langsong.svg" alt="" loading="lazy"><figcaption><b><span lang="vi">Lặng Sóng</span><span lang="en">Still Waters</span></b><span lang="vi">Thở chậm để làm lặng những vòng xoáy.</span><span lang="en">Breathe slowly to calm the whirlpools.</span></figcaption></figure>
+<figure class="river"><img src="assets/rivers/rabien.svg" alt="" loading="lazy"><figcaption><b><span lang="vi">Ra Biển</span><span lang="en">To the Sea</span></b><span lang="vi">Bờ lùi xa, gió đổi chiều, và mặt trời mọc trên biển.</span><span lang="en">The banks fall away, the wind turns, and the sun rises over the sea.</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="h-market">
+<div class="wrap">
+<div class="eyebrow"><span lang="vi">Chợ Đêm</span><span lang="en">The Night Market</span></div>
+<h2 id="h-market"><span lang="vi">Nhặt Lửa Đêm, đổi đèn và nhạc</span><span lang="en">Gather Night Fire, trade for lanterns and music</span></h2>
+<p class="lead"><span lang="vi">Năm kiểu đèn và các bản nhạc nền: đàn bầu, đàn tranh, sáo trúc, trống hội.</span><span lang="en">Five lanterns and music played on the monochord, zither, bamboo flute and festival drums.</span></p>
+<div class="market">
+<figure><div class="pic"><img src="assets/lanterns/sen-lit.svg" alt="" loading="lazy"></div><figcaption><span lang="vi">Sen Hồng</span><span lang="en">Pink Lotus</span></figcaption></figure>
+<figure><div class="pic"><img src="assets/lanterns/bachlien-lit.svg" alt="" loading="lazy"></div><figcaption><span lang="vi">Bạch Liên</span><span lang="en">White Lotus</span></figcaption></figure>
+<figure><div class="pic"><img src="assets/lanterns/thuyen-lit.svg" alt="" loading="lazy"></div><figcaption><span lang="vi">Thuyền Giấy</span><span lang="en">Paper Boat</span></figcaption></figure>
+<figure><div class="pic"><img src="assets/lanterns/longdo-lit.svg" alt="" loading="lazy"></div><figcaption><span lang="vi">Lồng Đỏ</span><span lang="en">Red Lantern</span></figcaption></figure>
+<figure><div class="pic"><img src="assets/lanterns/ongsao-lit.svg" alt="" loading="lazy"></div><figcaption><span lang="vi">Ông Sao</span><span lang="en">Star Lantern</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="h-private" style="padding-top:24px">
+<div class="wrap">
+<div class="eyebrow"><span lang="vi">Riêng tư</span><span lang="en">Private by design</span></div>
+<h2 id="h-private"><span lang="vi">Lời nguyện của bạn chỉ nằm trên máy của bạn</span><span lang="en">Your wishes stay on your device</span></h2>
+<ul class="promise">
+<li><span lang="vi">Không cần tài khoản</span><span lang="en">No account</span></li>
+<li><span lang="vi">Không quảng cáo</span><span lang="en">No ads</span></li>
+<li><span lang="vi">Không thu thập dữ liệu</span><span lang="en">No data collected</span></li>
+<li><span lang="vi">Chơi không cần mạng</span><span lang="en">Plays offline</span></li>
+</ul>
+<p style="margin-top:18px"><a href="privacy.html"><span lang="vi">Đọc Chính sách quyền riêng tư</span><span lang="en">Read the Privacy Policy</span></a></p>
+<p class="care"><span lang="vi">Đèn Trôi là một trò chơi để suy ngẫm. Trò chơi không thay thế được sự giúp đỡ của người thật. Nếu bạn đang gặp khó khăn, hãy nói chuyện với một người bạn tin, hoặc gọi số khẩn cấp nơi bạn sống.</span><span lang="en">Đèn Trôi is a game for reflection. It is not a substitute for help from real people. If you are going through a hard time, please talk to someone you trust or contact your local emergency number.</span></p>
+</div>
+</section>
+</main>
+
+<footer class="foot"><nav><a href="index.html"><span lang="vi">Trang chủ</span><span lang="en">Home</span></a><a href="privacy.html"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a><a href="terms.html"><span lang="vi">Điều khoản</span><span lang="en">Terms</span></a><a href="support.html"><span lang="vi">Hỗ trợ</span><span lang="en">Support</span></a></nav>
+<p>© 2026 JC Studio · <a href="mailto:luan91.official@gmail.com">luan91.official@gmail.com</a></p>
+<p class="fine"><span lang="vi">Trang này không dùng cookie, không phân tích, không tải gì từ nơi khác.</span><span lang="en">This site uses no cookies, no analytics and loads nothing from other hosts.</span></p></footer>
+<script src="assets/lang.js"></script>
+<script src="assets/motion.js"></script>
+</body>
+</html>
